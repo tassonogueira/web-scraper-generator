@@ -1,0 +1,6 @@
+{
+  "name": "Web Scraper Generator",
+  "description": "Configure, simulate, and export robust python web scraping scripts for any e-commerce category.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
